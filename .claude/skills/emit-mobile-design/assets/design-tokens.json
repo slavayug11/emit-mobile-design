@@ -1,0 +1,1010 @@
+{
+  "$description": "Emit App: токены дизайна из Figma «Mobile-UX» (ключ K8BEXXN0ovbAqCXMGfdBL1), коллекции «Emit · Цвет» (VariableCollectionId:285:2, режимы Light 285:0 и Dark 482:0) и «Emit · Размер» (VariableCollectionId:285:3, режим Base 285:1), типографика с доски 437:2. 1 px макета = 1 pt iOS. Выгружено 26.11.2026. Отступление от W3C: lineHeight в typography записан в px (pt iOS), а не множителем от размера шрифта.",
+  "color": {
+    "bg": {
+      "$type": "color",
+      "$value": "#F4F3EE",
+      "$description": "фон экрана",
+      "$extensions": {
+        "emit.modes": {
+          "light": "#F4F3EE",
+          "dark": "#171716"
+        },
+        "emit.figma": {
+          "name": "color/bg",
+          "id": "VariableID:285:4",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ]
+        },
+        "emit.swift": "EmitColor.bg"
+      }
+    },
+    "surface": {
+      "$type": "color",
+      "$value": "#FFFFFF",
+      "$description": "белые карточки",
+      "$extensions": {
+        "emit.modes": {
+          "light": "#FFFFFF",
+          "dark": "#262522"
+        },
+        "emit.figma": {
+          "name": "color/surface",
+          "id": "VariableID:285:5",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ]
+        },
+        "emit.swift": "EmitColor.surface"
+      }
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#141414",
+      "$description": "структура: кнопки, текст, активный таб",
+      "$extensions": {
+        "emit.modes": {
+          "light": "#141414",
+          "dark": "#F4F3EE"
+        },
+        "emit.figma": {
+          "name": "color/ink",
+          "id": "VariableID:285:6",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ]
+        },
+        "emit.swift": "EmitColor.ink"
+      }
+    },
+    "text-2": {
+      "$type": "color",
+      "$value": "#6F6E6A",
+      "$description": "вторичный текст",
+      "$extensions": {
+        "emit.modes": {
+          "light": "#6F6E6A",
+          "dark": "#A9A79F"
+        },
+        "emit.figma": {
+          "name": "color/text-2",
+          "id": "VariableID:285:7",
+          "scopes": [
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ]
+        },
+        "emit.swift": "EmitColor.text2"
+      }
+    },
+    "on-ink": {
+      "$type": "color",
+      "$value": "#FFFFFF",
+      "$description": "текст и иконки на чёрном",
+      "$extensions": {
+        "emit.modes": {
+          "light": "#FFFFFF",
+          "dark": "#141414"
+        },
+        "emit.figma": {
+          "name": "color/on-ink",
+          "id": "VariableID:285:8",
+          "scopes": [
+            "SHAPE_FILL",
+            "TEXT_FILL"
+          ]
+        },
+        "emit.swift": "EmitColor.onInk"
+      }
+    },
+    "sun": {
+      "$type": "color",
+      "$value": "#FFCB3D",
+      "$description": "Emit и деньги пользователя",
+      "$extensions": {
+        "emit.modes": {
+          "light": "#FFCB3D",
+          "dark": "#6E5200"
+        },
+        "emit.figma": {
+          "name": "color/sun",
+          "id": "VariableID:285:9",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ]
+        },
+        "emit.swift": "EmitColor.sun"
+      }
+    },
+    "mint": {
+      "$type": "color",
+      "$value": "#A8E8CF",
+      "$description": "UzAvto",
+      "$extensions": {
+        "emit.modes": {
+          "light": "#A8E8CF",
+          "dark": "#1E5A47"
+        },
+        "emit.figma": {
+          "name": "color/mint",
+          "id": "VariableID:285:10",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ]
+        },
+        "emit.swift": "EmitColor.mint"
+      }
+    },
+    "rose": {
+      "$type": "color",
+      "$value": "#F7B7D2",
+      "$description": "покупки в рассрочку",
+      "$extensions": {
+        "emit.modes": {
+          "light": "#F7B7D2",
+          "dark": "#6A2E48"
+        },
+        "emit.figma": {
+          "name": "color/rose",
+          "id": "VariableID:285:11",
+          "scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ]
+        },
+        "emit.swift": "EmitColor.rose"
+      }
+    },
+    "success": {
+      "$type": "color",
+      "$value": "#166534",
+      "$description": "успех, только текст и точка",
+      "$extensions": {
+        "emit.modes": {
+          "light": "#166534",
+          "dark": "#5ED08F"
+        },
+        "emit.figma": {
+          "name": "color/success",
+          "id": "VariableID:285:12",
+          "scopes": [
+            "SHAPE_FILL",
+            "TEXT_FILL"
+          ]
+        },
+        "emit.swift": "EmitColor.success"
+      }
+    },
+    "warning": {
+      "$type": "color",
+      "$value": "#9A5B00",
+      "$description": "ожидание, не жёлтый",
+      "$extensions": {
+        "emit.modes": {
+          "light": "#9A5B00",
+          "dark": "#F0B54A"
+        },
+        "emit.figma": {
+          "name": "color/warning",
+          "id": "VariableID:285:13",
+          "scopes": [
+            "SHAPE_FILL",
+            "TEXT_FILL"
+          ]
+        },
+        "emit.swift": "EmitColor.warning"
+      }
+    },
+    "error": {
+      "$type": "color",
+      "$value": "#B91C1C",
+      "$description": "ошибка",
+      "$extensions": {
+        "emit.modes": {
+          "light": "#B91C1C",
+          "dark": "#FF8078"
+        },
+        "emit.figma": {
+          "name": "color/error",
+          "id": "VariableID:285:14",
+          "scopes": [
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ]
+        },
+        "emit.swift": "EmitColor.error"
+      }
+    },
+    "incoming": {
+      "$type": "color",
+      "$value": "#0E6B4E",
+      "$description": "входящие суммы",
+      "$extensions": {
+        "emit.modes": {
+          "light": "#0E6B4E",
+          "dark": "#62D6A8"
+        },
+        "emit.figma": {
+          "name": "color/incoming",
+          "id": "VariableID:285:15",
+          "scopes": [
+            "TEXT_FILL"
+          ]
+        },
+        "emit.swift": "EmitColor.incoming"
+      }
+    },
+    "line": {
+      "$type": "color",
+      "$value": "#E6E3DA",
+      "$description": "разделители и пунктир",
+      "$extensions": {
+        "emit.modes": {
+          "light": "#E6E3DA",
+          "dark": "#403F39"
+        },
+        "emit.figma": {
+          "name": "color/line",
+          "id": "VariableID:285:16",
+          "scopes": [
+            "SHAPE_FILL",
+            "STROKE_COLOR"
+          ]
+        },
+        "emit.swift": "EmitColor.line"
+      }
+    },
+    "card": {
+      "humo": {
+        "$type": "color",
+        "$value": "#0D7D7F",
+        "$description": "обводка и бейдж HUMO",
+        "$extensions": {
+          "emit.modes": {
+            "light": "#0D7D7F",
+            "dark": "#0B7375"
+          },
+          "emit.figma": {
+            "name": "color/card/humo",
+            "id": "VariableID:285:17",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR"
+            ]
+          },
+          "emit.swift": "EmitColor.cardHumo"
+        }
+      },
+      "uzcard": {
+        "$type": "color",
+        "$value": "#1E5EFF",
+        "$description": "обводка и бейдж UZCARD; одинаково в обеих темах намеренно",
+        "$extensions": {
+          "emit.modes": {
+            "light": "#1E5EFF",
+            "dark": "#1E5EFF"
+          },
+          "emit.figma": {
+            "name": "color/card/uzcard",
+            "id": "VariableID:285:18",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR"
+            ]
+          },
+          "emit.swift": "EmitColor.cardUzcard"
+        }
+      },
+      "visa": {
+        "$type": "color",
+        "$value": "#1A1F71",
+        "$description": "обводка и бейдж Visa",
+        "$extensions": {
+          "emit.modes": {
+            "light": "#1A1F71",
+            "dark": "#444CC4"
+          },
+          "emit.figma": {
+            "name": "color/card/visa",
+            "id": "VariableID:285:19",
+            "scopes": [
+              "FRAME_FILL",
+              "SHAPE_FILL",
+              "STROKE_COLOR"
+            ]
+          },
+          "emit.swift": "EmitColor.cardVisa"
+        }
+      }
+    },
+    "text-2-tint": {
+      "$type": "color",
+      "$value": "#4F4E49",
+      "$description": "вторичный текст на цветных поверхностях (sun, mint, rose, line), контраст ≥ 5:1",
+      "$extensions": {
+        "emit.modes": {
+          "light": "#4F4E49",
+          "dark": "#DDD8CB"
+        },
+        "emit.figma": {
+          "name": "color/text-2-tint",
+          "id": "VariableID:443:217",
+          "scopes": [
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ]
+        },
+        "emit.swift": "EmitColor.text2Tint"
+      }
+    },
+    "success-on-ink": {
+      "$type": "color",
+      "$value": "#7FD9A6",
+      "$description": "успех на поверхностях ink (чёрных в Light)",
+      "$extensions": {
+        "emit.modes": {
+          "light": "#7FD9A6",
+          "dark": "#166534"
+        },
+        "emit.figma": {
+          "name": "color/success-on-ink",
+          "id": "VariableID:443:218",
+          "scopes": [
+            "SHAPE_FILL",
+            "TEXT_FILL"
+          ]
+        },
+        "emit.swift": "EmitColor.successOnInk"
+      }
+    },
+    "warning-on-ink": {
+      "$type": "color",
+      "$value": "#F2C66D",
+      "$description": "ожидание на поверхностях ink (чёрных в Light)",
+      "$extensions": {
+        "emit.modes": {
+          "light": "#F2C66D",
+          "dark": "#9A5B00"
+        },
+        "emit.figma": {
+          "name": "color/warning-on-ink",
+          "id": "VariableID:443:219",
+          "scopes": [
+            "SHAPE_FILL",
+            "TEXT_FILL"
+          ]
+        },
+        "emit.swift": "EmitColor.warningOnInk"
+      }
+    },
+    "error-on-ink": {
+      "$type": "color",
+      "$value": "#FF9A93",
+      "$description": "ошибка на поверхностях ink (чёрных в Light)",
+      "$extensions": {
+        "emit.modes": {
+          "light": "#FF9A93",
+          "dark": "#B91C1C"
+        },
+        "emit.figma": {
+          "name": "color/error-on-ink",
+          "id": "VariableID:443:220",
+          "scopes": [
+            "SHAPE_FILL",
+            "TEXT_FILL"
+          ]
+        },
+        "emit.swift": "EmitColor.errorOnInk"
+      }
+    },
+    "on-brand": {
+      "$type": "color",
+      "$value": "#FFFFFF",
+      "$description": "текст и иконки на заливках карт (card/humo, card/uzcard, card/visa), белый в обеих темах",
+      "$extensions": {
+        "emit.modes": {
+          "light": "#FFFFFF",
+          "dark": "#FFFFFF"
+        },
+        "emit.figma": {
+          "name": "color/on-brand",
+          "id": "VariableID:579:25440",
+          "scopes": [
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ]
+        },
+        "emit.swift": "EmitColor.onBrand"
+      }
+    }
+  },
+  "radius": {
+    "tile": {
+      "$type": "dimension",
+      "$value": "28px",
+      "$description": "плитки бенто",
+      "$extensions": {
+        "emit.figma": {
+          "name": "radius/tile",
+          "id": "VariableID:285:20",
+          "scopes": [
+            "CORNER_RADIUS"
+          ]
+        },
+        "emit.swift": "EmitSize.radiusTile",
+        "emit.unit": "pt"
+      }
+    },
+    "card": {
+      "$type": "dimension",
+      "$value": "24px",
+      "$description": "карточки, строки в карточках, шторки 28 сверху",
+      "$extensions": {
+        "emit.figma": {
+          "name": "radius/card",
+          "id": "VariableID:285:21",
+          "scopes": [
+            "CORNER_RADIUS"
+          ]
+        },
+        "emit.swift": "EmitSize.radiusCard",
+        "emit.unit": "pt"
+      }
+    },
+    "field": {
+      "$type": "dimension",
+      "$value": "20px",
+      "$description": "поля ввода, баннеры, предупреждения",
+      "$extensions": {
+        "emit.figma": {
+          "name": "radius/field",
+          "id": "VariableID:285:22",
+          "scopes": [
+            "CORNER_RADIUS"
+          ]
+        },
+        "emit.swift": "EmitSize.radiusField",
+        "emit.unit": "pt"
+      }
+    },
+    "pill": {
+      "$type": "dimension",
+      "$value": "999px",
+      "$description": "кнопки, чипы, таб-бар, сегменты",
+      "$extensions": {
+        "emit.figma": {
+          "name": "radius/pill",
+          "id": "VariableID:285:23",
+          "scopes": [
+            "CORNER_RADIUS"
+          ]
+        },
+        "emit.swift": "EmitSize.radiusPill",
+        "emit.unit": "pt"
+      }
+    }
+  },
+  "space": {
+    "xs": {
+      "$type": "dimension",
+      "$value": "4px",
+      "$description": "между строками текста в ячейке",
+      "$extensions": {
+        "emit.figma": {
+          "name": "space/xs",
+          "id": "VariableID:285:24",
+          "scopes": [
+            "GAP"
+          ]
+        },
+        "emit.swift": "EmitSize.spaceXs",
+        "emit.unit": "pt"
+      }
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "между клавишами, ячейками кода",
+      "$extensions": {
+        "emit.figma": {
+          "name": "space/sm",
+          "id": "VariableID:285:25",
+          "scopes": [
+            "GAP"
+          ]
+        },
+        "emit.swift": "EmitSize.spaceSm",
+        "emit.unit": "pt"
+      }
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "12px",
+      "$description": "иконка и текст в строке",
+      "$extensions": {
+        "emit.figma": {
+          "name": "space/md",
+          "id": "VariableID:285:26",
+          "scopes": [
+            "GAP"
+          ]
+        },
+        "emit.swift": "EmitSize.spaceMd",
+        "emit.unit": "pt"
+      }
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "поля экрана по бокам, между карточками",
+      "$extensions": {
+        "emit.figma": {
+          "name": "space/lg",
+          "id": "VariableID:285:27",
+          "scopes": [
+            "GAP"
+          ]
+        },
+        "emit.swift": "EmitSize.spaceLg",
+        "emit.unit": "pt"
+      }
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "20px",
+      "$description": "внутренний отступ крупных карточек",
+      "$extensions": {
+        "emit.figma": {
+          "name": "space/xl",
+          "id": "VariableID:285:28",
+          "scopes": [
+            "GAP"
+          ]
+        },
+        "emit.swift": "EmitSize.spaceXl",
+        "emit.unit": "pt"
+      }
+    },
+    "2xl": {
+      "$type": "dimension",
+      "$value": "24px",
+      "$description": "между блоками экрана",
+      "$extensions": {
+        "emit.figma": {
+          "name": "space/2xl",
+          "id": "VariableID:285:29",
+          "scopes": [
+            "GAP"
+          ]
+        },
+        "emit.swift": "EmitSize.space2xl",
+        "emit.unit": "pt"
+      }
+    }
+  },
+  "size": {
+    "tap-sm": {
+      "$type": "dimension",
+      "$value": "44px",
+      "$description": "Icon circle 44, кнопка «назад», минимальная цель",
+      "$extensions": {
+        "emit.figma": {
+          "name": "size/tap-sm",
+          "id": "VariableID:285:30",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ]
+        },
+        "emit.swift": "EmitSize.sizeTapSm",
+        "emit.unit": "pt"
+      }
+    },
+    "tap-md": {
+      "$type": "dimension",
+      "$value": "48px",
+      "$description": "Icon circle 48, аватар шапки",
+      "$extensions": {
+        "emit.figma": {
+          "name": "size/tap-md",
+          "id": "VariableID:285:31",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ]
+        },
+        "emit.swift": "EmitSize.sizeTapMd",
+        "emit.unit": "pt"
+      }
+    },
+    "tap-lg": {
+      "$type": "dimension",
+      "$value": "52px",
+      "$description": "Icon circle 52, пункт услуг",
+      "$extensions": {
+        "emit.figma": {
+          "name": "size/tap-lg",
+          "id": "VariableID:285:32",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ]
+        },
+        "emit.swift": "EmitSize.sizeTapLg",
+        "emit.unit": "pt"
+      }
+    },
+    "button": {
+      "$type": "dimension",
+      "$value": "52px",
+      "$description": "высота Button L",
+      "$extensions": {
+        "emit.figma": {
+          "name": "size/button",
+          "id": "VariableID:285:33",
+          "scopes": [
+            "WIDTH_HEIGHT"
+          ]
+        },
+        "emit.swift": "EmitSize.sizeButton",
+        "emit.unit": "pt"
+      }
+    }
+  },
+  "typography": {
+    "display": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Onest",
+        "fontWeight": 700,
+        "fontSize": "36px",
+        "lineHeight": "40px",
+        "letterSpacing": "-1.08px"
+      },
+      "$description": "баланс на главной, крупные суммы в героях и полях суммы",
+      "$extensions": {
+        "emit.role": "Display",
+        "emit.figma": {
+          "spec": "Bold 36 / 40 / −3 %",
+          "fontStyle": "Bold",
+          "letterSpacing": "-3%",
+          "sample": "437:481",
+          "table": "437:462"
+        },
+        "emit.lineHeight": {
+          "figma": "40px"
+        },
+        "emit.swift": "EmitFont.display",
+        "emit.ios": {
+          "scaling": "UIFontMetrics",
+          "textStyle": null,
+          "textStyleNote": "Стиль UIFont.TextStyle для роли в файле не записан: подтвердить.",
+          "dynamicType": {
+            "rule": "Bold 36 → ×1,35 → 49 pt",
+            "scaleAtAX": 1.35,
+            "fontSizeAtAX": "49px",
+            "layoutAtAX": "переносится по словам («UZS» уходит на вторую строку), не сжимается; герой-карточка растёт по высоте",
+            "source": "464:57"
+          }
+        }
+      }
+    },
+    "number": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Onest",
+        "fontWeight": 700,
+        "fontSize": "30px",
+        "lineHeight": "38px",
+        "letterSpacing": "-0.9px"
+      },
+      "$description": "число на плитке бенто",
+      "$extensions": {
+        "emit.role": "Number",
+        "emit.figma": {
+          "spec": "Bold 30 / auto / −3 %",
+          "fontStyle": "Bold",
+          "letterSpacing": "-3%",
+          "sample": "437:490",
+          "table": "437:462"
+        },
+        "emit.lineHeight": {
+          "figma": "auto",
+          "measured": "38px",
+          "note": "В макете интерлиньяж auto: высота строки по метрикам шрифта. В $value стоит высота однострочного образца 437:490 на доске 437:2."
+        },
+        "emit.swift": "EmitFont.number",
+        "emit.ios": {
+          "scaling": "UIFontMetrics",
+          "textStyle": null,
+          "textStyleNote": "Стиль UIFont.TextStyle для роли в файле не записан: подтвердить.",
+          "dynamicType": {
+            "rule": "Bold 30 → ×1,35 → 41 pt",
+            "scaleAtAX": 1.35,
+            "fontSizeAtAX": "41px",
+            "layoutAtAX": "плитка растёт по содержимому (HUG); сетка 2 колонки → 1 колонка",
+            "source": "464:57"
+          }
+        }
+      }
+    },
+    "title": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Onest",
+        "fontWeight": 700,
+        "fontSize": "22px",
+        "lineHeight": "28px",
+        "letterSpacing": "-0.44px"
+      },
+      "$description": "заголовок шторки и экранов статуса",
+      "$extensions": {
+        "emit.role": "Title",
+        "emit.figma": {
+          "spec": "Bold 22 / auto / −2 %",
+          "fontStyle": "Bold",
+          "letterSpacing": "-2%",
+          "sample": "437:499",
+          "table": "437:462"
+        },
+        "emit.lineHeight": {
+          "figma": "auto",
+          "measured": "28px",
+          "note": "В макете интерлиньяж auto: высота строки по метрикам шрифта. В $value стоит высота однострочного образца 437:499 на доске 437:2."
+        },
+        "emit.swift": "EmitFont.title",
+        "emit.ios": {
+          "scaling": "UIFontMetrics",
+          "textStyle": null,
+          "textStyleNote": "Стиль UIFont.TextStyle для роли в файле не записан: подтвердить.",
+          "dynamicType": {
+            "rule": "Bold 22 → ×1,5 → 33 pt",
+            "scaleAtAX": 1.5,
+            "fontSizeAtAX": "33px",
+            "layoutAtAX": "заголовок экрана в 2 строки; контент сдвигается вниз, а не перекрывается",
+            "source": "464:57"
+          }
+        }
+      }
+    },
+    "h2": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Onest",
+        "fontWeight": 600,
+        "fontSize": "20px",
+        "lineHeight": "26px",
+        "letterSpacing": "-0.2px"
+      },
+      "$description": "заголовок плитки, шапки экрана, шторки",
+      "$extensions": {
+        "emit.role": "H2",
+        "emit.figma": {
+          "spec": "SemiBold 20 / auto / −1 %",
+          "fontStyle": "SemiBold",
+          "letterSpacing": "-1%",
+          "sample": "437:508",
+          "table": "437:462"
+        },
+        "emit.lineHeight": {
+          "figma": "auto",
+          "measured": "26px",
+          "note": "В макете интерлиньяж auto: высота строки по метрикам шрифта. В $value стоит высота однострочного образца 437:508 на доске 437:2."
+        },
+        "emit.swift": "EmitFont.h2",
+        "emit.ios": {
+          "scaling": "UIFontMetrics",
+          "textStyle": null,
+          "textStyleNote": "Стиль UIFont.TextStyle для роли в файле не записан: подтвердить.",
+          "dynamicType": {
+            "rule": "SemiBold 20 → ×1,5 → 30 pt",
+            "scaleAtAX": 1.5,
+            "fontSizeAtAX": "30px",
+            "layoutAtAX": "заголовок плитки и секции: FILL + перенос; «заголовок · сумма» секции вертикально",
+            "source": "464:57"
+          }
+        }
+      }
+    },
+    "body": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Onest",
+        "fontWeight": 600,
+        "fontSize": "15px",
+        "lineHeight": "19px",
+        "letterSpacing": "0px"
+      },
+      "$description": "заголовки строк: операции, настройки, контакты",
+      "$extensions": {
+        "emit.role": "Body",
+        "emit.figma": {
+          "spec": "SemiBold 15 / auto",
+          "fontStyle": "SemiBold",
+          "letterSpacing": "0%",
+          "sample": "437:517",
+          "table": "437:462"
+        },
+        "emit.lineHeight": {
+          "figma": "auto",
+          "measured": "19px",
+          "note": "В макете интерлиньяж auto: высота строки по метрикам шрифта. В $value стоит высота однострочного образца 437:517 на доске 437:2."
+        },
+        "emit.swift": "EmitFont.body",
+        "emit.ios": {
+          "scaling": "UIFontMetrics",
+          "textStyle": null,
+          "textStyleNote": "Стиль UIFont.TextStyle для роли в файле не записан: подтвердить.",
+          "dynamicType": {
+            "rule": "SemiBold 15 → ×2 → 30 pt",
+            "scaleAtAX": 2.0,
+            "fontSizeAtAX": "30px",
+            "layoutAtAX": "заголовок строки; сумма операции переезжает под заголовок, иконка остаётся слева сверху",
+            "source": "464:57"
+          }
+        }
+      }
+    },
+    "body-value": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Onest",
+        "fontWeight": 600,
+        "fontSize": "14px",
+        "lineHeight": "18px",
+        "letterSpacing": "-0.14px"
+      },
+      "$description": "значения KV-строк, суммы в списках",
+      "$extensions": {
+        "emit.role": "Body · value",
+        "emit.figma": {
+          "spec": "SemiBold 14 / auto / −1 %",
+          "fontStyle": "SemiBold",
+          "letterSpacing": "-1%",
+          "sample": "437:526",
+          "table": "437:462"
+        },
+        "emit.lineHeight": {
+          "figma": "auto",
+          "measured": "18px",
+          "note": "В макете интерлиньяж auto: высота строки по метрикам шрифта. В $value стоит высота однострочного образца 437:526 на доске 437:2."
+        },
+        "emit.swift": "EmitFont.bodyValue",
+        "emit.ios": {
+          "scaling": "UIFontMetrics",
+          "textStyle": null,
+          "textStyleNote": "Стиль UIFont.TextStyle для роли в файле не записан: подтвердить.",
+          "dynamicType": {
+            "rule": "SemiBold 14 → ×2 → 28 pt",
+            "scaleAtAX": 2.0,
+            "fontSizeAtAX": "28px",
+            "layoutAtAX": "KV-строка становится вертикальной: подпись сверху, значение снизу, выравнивание слева",
+            "source": "464:57"
+          }
+        }
+      }
+    },
+    "body-regular": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Onest",
+        "fontWeight": 400,
+        "fontSize": "14px",
+        "lineHeight": "20px",
+        "letterSpacing": "0px"
+      },
+      "$description": "подписи KV, описания в баннерах",
+      "$extensions": {
+        "emit.role": "Body · regular",
+        "emit.figma": {
+          "spec": "Regular 14 / 20",
+          "fontStyle": "Regular",
+          "letterSpacing": "0%",
+          "sample": "437:535",
+          "table": "437:462"
+        },
+        "emit.lineHeight": {
+          "figma": "20px"
+        },
+        "emit.swift": "EmitFont.bodyRegular",
+        "emit.ios": {
+          "scaling": "UIFontMetrics",
+          "textStyle": null,
+          "textStyleNote": "Стиль UIFont.TextStyle для роли в файле не записан: подтвердить.",
+          "dynamicType": {
+            "rule": "Regular 14 → ×2 → 28 pt",
+            "scaleAtAX": 2.0,
+            "fontSizeAtAX": "28px",
+            "layoutAtAX": "описания переносятся, высота строки растёт; кнопка CTA на всю ширину, подпись в 2 строки",
+            "source": "464:57"
+          }
+        }
+      }
+    },
+    "caption": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Onest",
+        "fontWeight": 400,
+        "fontSize": "12px",
+        "lineHeight": "16px",
+        "letterSpacing": "0px"
+      },
+      "$description": "подзаголовки строк, подсказки полей, подписи доков",
+      "$extensions": {
+        "emit.role": "Caption",
+        "emit.figma": {
+          "spec": "Regular 12 / 16",
+          "fontStyle": "Regular",
+          "letterSpacing": "0%",
+          "sample": "437:544",
+          "table": "437:462"
+        },
+        "emit.lineHeight": {
+          "figma": "16px"
+        },
+        "emit.swift": "EmitFont.caption",
+        "emit.ios": {
+          "scaling": "UIFontMetrics",
+          "textStyle": null,
+          "textStyleNote": "Стиль UIFont.TextStyle для роли в файле не записан: подтвердить.",
+          "dynamicType": {
+            "rule": "Regular 12 → ×2 → 24 pt",
+            "scaleAtAX": 2.0,
+            "fontSizeAtAX": "24px",
+            "layoutAtAX": "подзаголовки строк переносятся; чипы фильтров в несколько рядов (wrap)",
+            "source": "464:57"
+          }
+        }
+      }
+    },
+    "caption-min": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "Onest",
+        "fontWeight": 500,
+        "fontSize": "11px",
+        "lineHeight": "14px",
+        "letterSpacing": "0px"
+      },
+      "$description": "подписи иконок услуг и партнёров, минимальный размер в продукте",
+      "$extensions": {
+        "emit.role": "Caption · min",
+        "emit.figma": {
+          "spec": "Medium 11",
+          "fontStyle": "Medium",
+          "letterSpacing": "0%",
+          "sample": "437:553",
+          "table": "437:462"
+        },
+        "emit.lineHeight": {
+          "figma": "auto",
+          "measured": "14px",
+          "note": "В макете интерлиньяж auto: высота строки по метрикам шрифта. В $value стоит высота однострочного образца 437:553 на доске 437:2."
+        },
+        "emit.swift": "EmitFont.captionMin",
+        "emit.ios": {
+          "scaling": "UIFontMetrics",
+          "textStyle": null,
+          "textStyleNote": "Стиль UIFont.TextStyle для роли в файле не записан: подтвердить.",
+          "dynamicType": {
+            "rule": "Medium 11 → ×2 → 22 pt",
+            "scaleAtAX": 2.0,
+            "fontSizeAtAX": "22px",
+            "layoutAtAX": "подписи иконок услуг; Status bar, Tab bar и Home indicator не масштабируются",
+            "source": "464:57"
+          }
+        }
+      }
+    }
+  }
+}
